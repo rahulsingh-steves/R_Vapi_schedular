@@ -1,0 +1,5 @@
+flask
+requests
+python-dotenv
+apscheduler
+psycopg2-binary
